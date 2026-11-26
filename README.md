@@ -10,7 +10,6 @@
 ### 🔭 What am I currently working on?
 - 🦷 **Dental Management System** – Built with Node.js & Supabase for managing patient records, appointment scheduling, and calendar management.
 - 🧾 **Python Invoicing Application** – Featuring automated calculations and SQL-based invoice management.
-- 🤝 **[Komsha](https://www.komsha.rs/)** – Peer-to-peer platform for neighbor-to-neighbor item rentals and sharing.
 
 ---
 
