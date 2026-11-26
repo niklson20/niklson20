@@ -30,4 +30,3 @@
 
 ### 📫 How to reach me?
 - 📧 **Email:** [nikola.j00@gmail.com](mailto:nikola.j00@gmail.com)
-- 📍 **Location:** Serbia
